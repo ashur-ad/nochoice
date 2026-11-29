@@ -951,6 +951,17 @@ body { font-weight: 400; letter-spacing: 0.002em; }
   border: 1px solid var(--ink); border-radius: 999px; padding: 5px 12px; color: var(--ink);
   white-space: nowrap;
 }
+/* small pill on a category photo, e.g. a service offered at one studio only */
+.frame.has-badge { position: relative; }
+.cat-badge {
+  position: absolute; left: 10px; top: 10px; z-index: 1;
+  font-family: var(--mono); font-size: 9.5px; letter-spacing: .14em; text-transform: uppercase;
+  background: rgba(18, 18, 18, .78); color: #F2F1EF; border-radius: 999px; padding: 6px 11px;
+  white-space: nowrap; max-width: calc(100% - 20px); overflow: hidden; text-overflow: ellipsis;
+}
+@media (max-width: 600px) {
+  .cat-badge { left: 6px; top: 6px; font-size: 7.5px; letter-spacing: .06em; padding: 4px 7px; max-width: calc(100% - 12px); }
+}
 .svc-pending { font-size: 14.5px; color: var(--ink-2); max-width: 56ch; }
 
 @media (prefers-reduced-motion: reduce) { .cat:hover .cat-ph { transform: none; } }
