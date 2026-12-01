@@ -475,7 +475,7 @@
       q('.gc-card-only').hidden = box;
       q('.gc-box-only').hidden = !box;
       q('#gc-modal-kicker').textContent = (box ? 'Gift box' : 'Gift card') +
-        ' · Pay $' + current.pay + ', get $' + current.value;
+        ' · $' + current.pay;
       q('#gc-modal-title').textContent = box ? 'Collect it in studio' : 'Who is it for?';
       syncFor();
       dlg.showModal();

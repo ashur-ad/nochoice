@@ -1198,7 +1198,7 @@ body { font-weight: 400; letter-spacing: 0.002em; }
   color: var(--ink-2);
 }
 .gc-get {
-  margin-top: 4px; font-family: var(--display); font-weight: 400;
+  margin-top: 16px; font-family: var(--display); font-weight: 400;
   font-size: clamp(34px, 3.2vw, 48px); line-height: 1; letter-spacing: .01em;
   font-variant-numeric: lining-nums;
 }
